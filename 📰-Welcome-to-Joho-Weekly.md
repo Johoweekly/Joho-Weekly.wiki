@@ -22,7 +22,7 @@ Weekly issues every 7 days
 
 New editions, new topics — always fresh
 
-🎁 Subscription Plan
+🎁 Subscription Plan-
 🔥 1st Month Free!
 
 Anyone who subscribes in the first month i.e 23rd of july-23rd of august gets full access without paying
@@ -54,7 +54,7 @@ Pretend it’s your work
 
 We worked hard on this — please respect that 💪
 
-📣 Announcements
+📣 Announcements-
 Check the Discussions tab for:
 
 Released updates
@@ -65,16 +65,16 @@ Feedback opportunities
 
 Surprise events 👀
 
-🛡️ Contributions
+🛡️ Contributions-
 Joho is not open-source. You can’t contribute directly or edit code.
 If you spot typos or want to suggest ideas, just open a GitHub issue or use the contact form on our website.
 
-🌐 Official Website
+🌐 Official Website-
 👉 Joho Weekly| Digital Newsletter
 
 Bookmark it. Share it. Read it every week.
 
-🙌 Thank You for the Support
+🙌 Thank You for the Support-
 We’re just two teens building something we love.
 Joho Weekly is for the curious, the chill, and the creators.
 You’re one of us now 💙
