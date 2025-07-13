@@ -37,21 +37,6 @@ No commitment, just pure Joho awesomeness
 ₹335 Yearly
 (Buy straight from our site via Gmail)
 
-👑 Founders
-Avaneesh Nanivadekar
-🎓 Age: 14
-
-🏏 Cricketer + The real mastermind behind the site and the git-hub page
-
-📍 Sangli, Maharashtra
-
-Lalith
-🎧 Age: 15
-
-💻 Tech-lover + Chillwave fan
-
-📍 Thrissur, Kerala
-
 🔐 License – What You Can & Can’t Do
 We are protected under the CC BY-NC-ND 4.0 License
 
